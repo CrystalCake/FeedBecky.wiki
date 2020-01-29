@@ -18,9 +18,7 @@ kurze Erklärung was FeedBecky ist.
    - Implementierung
    - Evaluation
 
-5. Präsentation
-
-6. Video
+5. Video
    - [FeedBecky](https://www.youtube.com/watch?v=sBKwgddhyz4&feature=youtu.be)
    - [FeedBecky - Dubstep Version](https://www.youtube.com/watch?v=xp6ooFCn3MU&feature=youtu.be)
 
