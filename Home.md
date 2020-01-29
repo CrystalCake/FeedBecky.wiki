@@ -8,6 +8,7 @@ kurze Erklärung was FeedBecky ist.
    - Das Team
    - Das Projekt
    - Ziele
+   - Tools
 
 2. Konzept
    - Brainstorming
