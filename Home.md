@@ -1,6 +1,6 @@
 # FeedBecky
 
-kurze Erklärung was FeedBecky ist.
+FeedBecky ist ein RFID-basiertes Feedbacksystem für Vorlesungen das eine Bewertung pro Vorlesung zulässt.
 
 # Inhalt
 
