@@ -2,7 +2,7 @@
 Für dieses Projekt verantwortlich ist das vierköpfige Sutdententeam bestehend aus:
 - Patrik Jersak
 - Thomas Treichel
-- Lukas Weber
+- [Lukas Weber](https://www.xing.com/profile/Lukas_Weber80/cv)
 - Max Zug
 
 # Das Projekt
