@@ -4,7 +4,7 @@ kurze Erklärung was FeedBecky ist.
 
 # Inhalt
 
-1. Einleitung
+1. [Einleitung](https://github.com/CrystalCake/IoTFeedbackSystem/wiki/Einleitung)
    - Das Team
    - Das Projekt
    - Ziele
