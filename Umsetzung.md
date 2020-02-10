@@ -1,3 +1,8 @@
+## Implementierung des Prototypen
+
+Zur Implementierung des Prototypen wurden mehrere Pyhton Skripte und eine Datenbank verwendet.
+Auf der Seite des Professors ist das Python Skript sowohl für das Auslesen der RFID Chips, als auch für das Anzeigen der einzelnen Ansichten zuständig. Für das Auslesen der RFID Chips haben wir die 
+
 ## Evaluierung
 
 ### Design Prinzipien
