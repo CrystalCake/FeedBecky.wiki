@@ -20,7 +20,7 @@ Komponenten
 * Raspberry Pi Zero W
 * RFID Leser
 
-Zustände
+Zustände\
 Das Bewertungssystem verfügt über zwei Zustände die es einnimmt. 
 * Keine Vorlesung
 * Vorlesung
