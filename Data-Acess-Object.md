@@ -1,9 +1,9 @@
-Die Feedbecky Komponenten befinden sich im selben Netzwerk und kommunizieren lediglich mit der Datenbank, die in dem PoC sich ebenfalls auf dem Kontrollsystem befindet. Dafür wurde ein Data Acces Object erstellt, dass alle Funktionalitäten für die Komponenten beherbergt. Folgend werden die Zugriffe aufgezeigt
+Die Feedbecky Komponenten befinden sich im selben Netzwerk und kommunizieren lediglich mit der Datenbank, die in dem PoC sich ebenfalls auf dem Kontrollsystem befindet. Dafür wurde ein Data Acces Object erstellt, dass alle Funktionalitäten für die Komponenten beherbergt. Folgend werden die Zugriffe aufgezeigt.
 
 
 
 ## Kontrollsystem Funktionen
-
+Das sind die Funktionen die das Kontrollsystem verwendet um Vorlesungen zu erstellen, zu beenden und Informationen über diese zu erhalten.
 **Hole Namen vom Professor**
 ```   
     def get_prof_name(prof_ID):
@@ -13,6 +13,7 @@ Die Feedbecky Komponenten befinden sich im selben Netzwerk und kommunizieren led
             return row[1]
         return 0;
 ```
+Durch diese Funktion erhält das Kontrollsystem den zu der Karten-ID passenden Namen vom Professor, der gerade eine Vorlesung gestartet hat.
 
 **Erstelle Vorlesung**
 ```
@@ -25,6 +26,7 @@ Die Feedbecky Komponenten befinden sich im selben Netzwerk und kommunizieren led
         "AND startDatum = endDatum", [lec_name, prof_id, raum])\
         return cursor.fetchall()[0][0]
 ```
+Diese Funktion wird von dem Kontrollsystem aufgerufen, wenn der Profesor seine Karte auf das RFID panel setzt um eine Vorlesung zu starten. Beim erstellen einer Vorlesung wird das Startdatum und das Enddatum auf den gleichen Zeitpunkt des Beginns gesetzt. Diese übereinstimmung wird folgend als zeichen einer laufenden Vorlesung genommen. Nachdem die Vorlesung eröffnet wurde, wird ihre ID in der Datenbank gesucht und zurückgegeben.
 
 **Beende Vorlesung**
 ```
@@ -32,6 +34,7 @@ Die Feedbecky Komponenten befinden sich im selben Netzwerk und kommunizieren led
         cursor.execute("UPDATE Vorlesung SET endDatum = current_timestamp() WHERE id=%s", [vorlesungs_ID])
         return 0;
 ```
+Mit der aus der Erstellung erhaltenen Vorlesungs-ID, wird bei einem erneuten auflegen der Karte diese Vorlesung geschlossen, indem das Enddatum auf den Momemntanen Zeitpunkt aktualisiert wird. 
 
 **Get Bewertungen**
 ```
@@ -62,15 +65,11 @@ Die Feedbecky Komponenten befinden sich im selben Netzwerk und kommunizieren led
             wert_5 = row[0]
         return (wert_1, wert_2, wert_3, wert_4, wert_5)
 ```
+Nach dem Beenden einer aktiven Vorlesung, werden die für diese sepzielle Vorlesungs-ID abgegeben Berwertungen aus der Datenbank geholt und zusammen zurückgegeben. 
 
 ## Bewertungssystem Funktionen
-
-**Gebe Bewertung ab**
-```
-    def post_bewertung(wert, vorlesungs_ID):
-        cursor.execute("INSERT INTO Bewertung (wert, vorlesungsID) VALUES (%s, %s)", [wert, vorlesungs_ID])
-        return 0;
-```
+Hierbei handelt es sich um die Funktionen, die das Bewertungssystem verwendet, um den Studenten die Möglichkeit zu geben Vorlesungen zu bewerten.
+ 
 
 **Hole ID von laufender Vorlesung**
 ```
@@ -82,6 +81,16 @@ Die Feedbecky Komponenten befinden sich im selben Netzwerk und kommunizieren led
         else:
             return 0
 ```
+Durch diese Funktion, erfährt das Bewertungssystem ob eine Vorlesung in ihrem gesetzten Raum aktiv ist. Wenn dies der Fall ist, erhäklt es die entsprechende Vorlesungs-ID sonst den Wert 0.
+
+**Gebe Bewertung ab**
+```
+    def post_bewertung(wert, vorlesungs_ID):
+        cursor.execute("INSERT INTO Bewertung (wert, vorlesungsID) VALUES (%s, %s)", [wert, vorlesungs_ID])
+        return 0;
+```
+Hier wird zu der Vorlesungs-ID eine Bewertung abgegeben.
+
 
 ## Mögliche Funktionen
 
