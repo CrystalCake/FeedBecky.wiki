@@ -4,7 +4,7 @@
    * [Komponenten](https://github.com/CrystalCake/IoTFeedbackSystem/wiki/Komponenten)
    * [Data Access Object](https://github.com/CrystalCake/IoTFeedbackSystem/wiki/Data-Acess-Object)
 * [Video](https://github.com/CrystalCake/IoTFeedbackSystem/wiki/Video)
-* [Vision](https://github.com/CrystalCake/IoTFeedbackSystem/wiki/Ausblick)
+* [Ausblick](https://github.com/CrystalCake/IoTFeedbackSystem/wiki/Ausblick)
 
    
 
