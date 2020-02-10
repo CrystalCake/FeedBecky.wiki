@@ -21,3 +21,9 @@ Bei Studenten wird ein manuelles Überschreiben notwendig, wenn eine falsche Bew
 Feedback über den aktuellen Zustand des Systems erhält der Professor über den eingebauten Bildschirm. Wird eine Vorlesung durch Auflegen der Karte gestartet, ändert sich die Ansicht auf dem Bildschirm und zeigt den Namen des Professors, die Startzeit und die aktuelle Dauer der Vorlesung an. Bei jedem Auflegen der Karte ändert sich die Ansicht des Bildschirms und gibt dem Professor damit Feedback.
 
 Für den Student ist als Feedback nur wichtig, ob der aufgelegte Chip erkannt wurde und die Bewertung damit korrekt eingegangen ist. Da der RFID Reader in unserem Fall kein eigenes Feedback gegeben hat, haben wir eine zusätzliche LED mit dem Raspberry Pi der Studenten verkabelt. Diese leuchtet jedes mal wenn ein Chip korrekt gelesen wurde für eine Sekunde auf. Der Student kann also am Aufleuchten der LED erkennen ob die Bewertung korrekt verbucht wurde oder nicht.
+
+### Smart Object Computer / Einbettung
+
+Bei Feebecky stellt für beide Komponenten ein Raspberry Pi einen Smart Object Computer dar. Durch ihn werden die beiden RFID Reader (Professor & Student) und auf der Professor Seit auch der Bildschirm als "Thing" mit dem Internet und einer dort liegenden Datenbank vernetzt. Die Kommunikation mit den RFID Readern wird über die GPIO Header des Raspberry Pi realisiert. Auf der Seite des Professors, wird zusätzlich eine Verbindung zum Bildschirm über HDMI umgesetzt. Da RFID Chips auch beschreibbar sind, wird für jeden Chip und jede Karte ein entsprechender Wert hinterlegt der mithilfe eines Python Skripts auf den Raspberry Pis in der Datenbank hinterlegt und ausgelesen werden kann. Die Python Skripte sorgen dafür, dass die komplette Kommunikation mit dem System nur über die RFID Chips erfolgen kann und jedes Auflegen der Chips richtig interpretiert und verarbeitet wird.
+
+### Beseitigung von Medienbrüchen
