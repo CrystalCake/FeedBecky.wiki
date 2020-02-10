@@ -1,3 +1,5 @@
+Feedbecky besteht bei dem PoC grundsätzlich aus zwei Komponenten, dem Kontrollsystem, das vom Professor bedient wird, sowie dem Bewertungssystem, das von den Studenten verwendet wird um die Vorlesung zu bewerten und einer Datenbank, die persistent die Erhaltenen Informationen verwaltet. 
+
 ## Kontrollsystem
 Das Kontrollsystem ist ein Rasperry Pi 4, der über einen RFID Scanner und einen Bildschirm verfügt. Er dient dem Professor, um Vorlesungen zu beginnen und sie zu beenden. Wenn eine Vorlesung beendet wird, so werden die erhaltenen Bewetungen für diese Vorlesung auf dem Bildschirm dargestellt.
 Komponenten
