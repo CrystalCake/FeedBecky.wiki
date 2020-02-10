@@ -2,7 +2,7 @@
 
 ### Design Prinzipien
 
-Bei der Entwicklung von IoT Produkten gibt es verschiedene Entwurfsmuster, wie Invisibility, Manual Override und Feedback, welche berücksichtigt und umgesetzt werden sollten. Wie wir diese Entwurfsmuster bei Feedbecky umgesetzt haben, wollen wir im folgenden kurz beschreiben. Da Feedbecky aus zwei Komponenten, Professoren Komponenten und Studentenkomponente besteht, werden beide jeweils getrennt betrachtet.
+Bei der Entwicklung von IoT Produkten gibt es verschiedene Entwurfsmuster, wie Invisibility, Manual Override und Feedback, welche berücksichtigt und umgesetzt werden sollten. Wie wir diese Entwurfsmuster bei Feedbecky umgesetzt haben, wollen wir im folgenden kurz beschreiben. Da Feedbecky aus zwei Komponenten, Professoren- und Studentenkomponente, besteht werden beide jeweils getrennt betrachtet.
 
 **Invisibility**
 
@@ -15,3 +15,9 @@ Auf der Seite der Studenten gilt es ebenfalls nur den richtigen RFID Chip aufzul
 Ein manuelles Überschreiben des Systems wird auf Seiten des Professors dann notwendig, wenn eine Vorlesung aus versehen gestartet oder beendet wird. In beiden Fällen, kann das System einfach überschrieben werden. Im Fall einer aus versehen gestarteten Vorlesung, kann der Professor die Karte erneut auflegen um die Vorlesung zu beenden, da in diesem Fall keine Bewertungen eingehen berücksichtigt Feedbecky Vorlesungen ohne Bewertungen nicht in den Gesamtbewertungen. Die falsch gestartete Vorlesung hätte in diesem Fall also keine Auswirkungen. Das gleiche gilt für Vorzeitig beendete Vorlesungen, da auch in diesem Fall noch keine Bewertungen eingegangen sind.
 
 Bei Studenten wird ein manuelles Überschreiben notwendig, wenn eine falsche Bewertung abgegeben wurde. Für diesen Fall, machen wir uns die Eigenschaft einer UUID von RFID Chips zunutze. Wird der gleiche Chip in einer Vorlesung ein zweites mal aufgelegt, wird die abgegebene Bewertung rückgängig gemacht. Das verhindert auf der einen Seite das ein Student mehrere Bewertungen abgeben kann und bietet eine Möglichkeit das System manuell zu Überschreiben, obwohl es nur eine einzige Interaktionsmöglichkeit (über Auflegen der RFID Chips) mit dem System gibt. 
+
+**Feedback**
+
+Feedback über den aktuellen Zustand des Systems erhält der Professor über den eingebauten Bildschirm. Wird eine Vorlesung durch Auflegen der Karte gestartet, ändert sich die Ansicht auf dem Bildschirm und zeigt den Namen des Professors, die Startzeit und die aktuelle Dauer der Vorlesung an. Bei jedem Auflegen der Karte ändert sich die Ansicht des Bildschirms und gibt dem Professor damit Feedback.
+
+Für den Student ist als Feedback nur wichtig, ob der aufgelegte Chip erkannt wurde und die Bewertung damit korrekt eingegangen ist. Da der RFID Reader in unserem Fall kein eigenes Feedback gegeben hat, haben wir eine zusätzliche LED mit dem Raspberry Pi der Studenten verkabelt. Diese leuchtet jedes mal wenn ein Chip korrekt gelesen wurde für eine Sekunde auf. Der Student kann also am Aufleuchten der LED erkennen ob die Bewertung korrekt verbucht wurde oder nicht.
