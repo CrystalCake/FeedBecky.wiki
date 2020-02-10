@@ -4,6 +4,7 @@ Die Feedbecky Komponenten befinden sich im selben Netzwerk und kommunizieren led
 
 ## Kontrollsystem Funktionen
 Das sind die Funktionen die das Kontrollsystem verwendet um Vorlesungen zu erstellen, zu beenden und Informationen über diese zu erhalten.
+
 **Hole Namen vom Professor**
 ```   
     def get_prof_name(prof_ID):
