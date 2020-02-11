@@ -14,4 +14,4 @@ FeedBecky ist ein RFID gestütztes Feedback-System für Vorlesungen. Das besonde
 
 # Ziel
 Ziel des Projektes war es einen funktionsfähigen Prototypen für ein RFID gestütztes Feedback System zu implementieren. 
-Das System ist vor allem darauf ausgelegt das kein Medienbruch stattfinden muss um eine Bewertung abzugeben, sondern das die Abgabe in den natürlichen Bewegungsablauf beim verlassen eines Raumes eigebunden wird. Dies bietet den Vorteil das nur ein sehr geringer extra Aufwand entsteht.
+Das System ist vor allem darauf ausgelegt das kein Medienbruch stattfinden muss um eine Bewertung abzugeben, sondern das die Abgabe in den natürlichen Bewegungsablauf beim verlassen eines Raumes eigebunden wird. Dies bietet den Vorteil das nur ein sehr geringer extra Aufwand für die Studenten entsteht.
