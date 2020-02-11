@@ -7,6 +7,7 @@ Für dieses Projekt verantwortlich ist das vierköpfige Sutdententeam bestehend 
 
 # Das Projekt
 FeedBecky ist ein RFID gestütztes Feedback-System für Vorlesungen. Das besondere an FeedBecky ist, dass es durch die Unterteilung in fünf RFID-Chips eine große Vielfalt von Feedback ermöglicht wird ohne, dass das System zu komplex wird. Auch ist mit FeedBecky ein sehr feingranulares Feedback möglich da Feedback nach jeder einzelnen Vorlesung gesammelt wird.
+
 ![Konzept Entwurf](https://github.com/CrystalCake/IoTFeedbackSystem/blob/master/Images/Konzept.png)
 
 # Ziel
