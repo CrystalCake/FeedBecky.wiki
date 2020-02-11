@@ -4,7 +4,7 @@
 Für das MVP wurden folgende Funktionen definiert:
   - Starten von Vorlesungen durch den Professor
   - Abgabe von Bewertungen
-  - Verschiedene Bewertungstypen
+  - Verschiedene Bewertungsmöglichkeiten
   - Auswertung der Bewertungen 
   - UI für den Professor um die Usability zu verbessern
 
