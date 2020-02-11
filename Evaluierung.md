@@ -26,7 +26,7 @@ Für den Student ist als Feedback nur wichtig, ob der aufgelegte Chip erkannt wu
 
 Basierend auf den Wertschöpfungsstufen nach Fleisch et al (2014) haben wir uns damit auseinander gesetzt, welche Komponenten je Schicht für das MVP relevant sind. Das Modell stellt die Lösung als Kombination von Funktionen der physischen und der digitalen Wert dar. Der Kundennutzen wird zwar primär durch den Digitalen Service auf oberster Ebene adressiert. Dieser kann jedoch nur durch die effektive Kombination der beiden Welten realisiert werden.
 
-![](https://github.com/CrystalCake/IoTFeedbackSystem/blob/master/Fleischformel.png?raw=true)
+![Fleischformel](https://github.com/CrystalCake/FeedBecky/blob/master/Images/Fleischformel.png)
 
 ### Smart Object Computer / Einbettung
 
