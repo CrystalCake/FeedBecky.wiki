@@ -1,12 +1,13 @@
 # Das Team
 Für dieses Projekt verantwortlich ist das vierköpfige Sutdententeam bestehend aus:
-- Patrik Jersak
-- Thomas Treichel
-- Lukas Weber ([Xing](https://www.xing.com/profile/Lukas_Weber80/cv)/[LinkedIn](https://www.linkedin.com/in/lukas-weber-38b716133/))
-- Max Zug
+- [Patrik Jersak](https://github.com/patrik-jersak)
+- [Thomas Treichel](https://github.com/Tordu5)
+- [Lukas Weber](https://github.com/CrystalCake)
+- [Max Zug](https://github.com/Zebarion)
 
 # Das Projekt
 FeedBecky ist ein RFID gestütztes Feedback-System für Vorlesungen. Das besondere an FeedBecky ist, dass es durch die Unterteilung in fünf RFID-Chips eine große Vielfalt von Feedback ermöglicht wird ohne, dass das System zu komplex wird. Auch ist mit FeedBecky ein sehr feingranulares Feedback möglich da Feedback nach jeder einzelnen Vorlesung gesammelt wird.
+![Konzept Entwurf](https://github.com/CrystalCake/IoTFeedbackSystem/blob/master/Images/Konzept.png)
 
 # Ziel
 Ziel des Projektes war es einen funktionsfähigen Prototypen für ein RFID gestütztes Feedback System zu implementieren. 
