@@ -28,6 +28,7 @@ Diese Funktionen wurden hintenangestellt da sie für das MVP nicht benötigt wer
 ## Vorgehensweise
 
 ### Themenfindung
+Wir hatten uns als Gruppe bereits vor der Themenvergabe zusammengefunden. Nach der Vorstellung der Hackaton Projekte diskutierten wir über mögliche Themen und deren Umsetzung. Da uns das Thema Feedback zu Vorlesungen am meisten Interessiert hat wählten wir das Embedded Feedback System. Wir diskutierten in der Gruppe mögliche Umsetzungen des Themas und einigten uns auf die Bewertung durch RFID Chips. Daraufhin planten wir die weiteren notwendigen Komponenten.
 
 
 ### Kick-Off Termin
