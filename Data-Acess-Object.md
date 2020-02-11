@@ -92,12 +92,3 @@ Durch diese Funktion, erfährt das Bewertungssystem ob eine Vorlesung in ihrem g
 ```
 Hier wird zu der Vorlesungs-ID eine Bewertung abgegeben.
 
-
-## Mögliche Funktionen
-
-**Hole alle Vorlesungen vom Professor**
-```
-    def get_vorlesungen(prof_ID):
-        cursor.execute("SELECT * FROM Vorlesung WHERE id=%s", [prof_ID])
-        return cursor.fetchall()
-```
