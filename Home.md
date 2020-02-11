@@ -5,20 +5,15 @@ FeedBecky ist ein RFID-basiertes Feedbacksystem für Vorlesungen das eine Bewert
 # Inhalt
 
 1. [Einleitung](https://github.com/CrystalCake/IoTFeedbackSystem/wiki/Einleitung)
-   - Das Team
-   - Das Projekt
-   - Ziele
-   - Tools
-
-2. [Konzept](https://github.com/CrystalCake/IoTFeedbackSystem/wiki/Konzept)
-   - Brainstorming
+   - Einleitung
    - Konzept
 
-4. [Umsetzung](https://github.com/CrystalCake/IoTFeedbackSystem/wiki/Umsetzung)
-   - Implementierung
-   - Evaluation
+2. [Umsetzung](https://github.com/CrystalCake/IoTFeedbackSystem/wiki/Umsetzung)
+   - Komponenten
+   - Data Access Object
+   - Evaluierung
 
-5. [Video](https://github.com/CrystalCake/IoTFeedbackSystem/wiki/Video)
-   - [FeedBecky](https://www.youtube.com/watch?v=sBKwgddhyz4&feature=youtu.be)
-   - [FeedBecky - Dubstep Version](https://www.youtube.com/watch?v=xp6ooFCn3MU&feature=youtu.be)
+3. Ergebnis
+   - Video
+   - Ausblick
 
