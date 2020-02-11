@@ -22,7 +22,7 @@ Diese Funktionen wurden hintenangestellt da sie für das MVP nicht benötigt wer
 ## Geschäftsmodell
 ### Value Proposition
 
-![Value Proposition](https://github.com/CrystalCake/FeedBecky/blob/master/Images/Value%20Proposition.png)
+![Value Proposition](https://github.com/CrystalCake/FeedBecky/blob/master/Images/Value%20Prop.png)
 
 ## Vorgehensweise
 
