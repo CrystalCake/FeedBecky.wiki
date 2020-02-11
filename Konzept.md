@@ -4,6 +4,10 @@
 
 ## Geschäftsmodell
 
+## Vorgehensweise
+![Vorbereitungstreffen](https://github.com/CrystalCake/FeedBecky/blob/master/Images/Vorbereitung_1.jpeg)
+![Vorbereitungstreffen](https://github.com/CrystalCake/FeedBecky/blob/master/Images/Vorbereitung_2.jpeg)
+
 ## Vorbereitung
 
 ![Konzept Entwurf](https://github.com/CrystalCake/IoTFeedbackSystem/blob/master/Images/Konzept.png)
