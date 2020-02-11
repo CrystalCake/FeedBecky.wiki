@@ -5,7 +5,6 @@
 ## Geschäftsmodell
 
 ## Vorgehensweise
-![Vorbereitungstreffen](https://github.com/CrystalCake/FeedBecky/blob/master/Images/Vorbereitung_1.jpeg)
 ![Vorbereitungstreffen](https://github.com/CrystalCake/FeedBecky/blob/master/Images/Vorbereitung_2.jpeg)
 
 ## Vorbereitung
