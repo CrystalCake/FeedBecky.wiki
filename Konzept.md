@@ -1,10 +1,35 @@
 # Konzept
 
 ## Minimal Valuable Product
+Für das MVP wurden folgende Funktionen definiert:
+  - Starten von Vorlesungen durch den Professor
+  - Abgabe von Bewertungen
+  - Auswertung der Bewertungen 
+  - UI für den Professor um die Usability zu verbessern
+
+  
+Diese Funktionen sind aus unsere Sicht essentiel für das MVP da die Grundlegenden Funktionen des Systems darstellen. Alle diese Funktionen werden benötigt um das Produkt vorzustellen / zu demonstrieren. 
+
+Folgende Funktionen wurden hintenangestellt:
+- Feedback ob die Bewertung eingegangen ist
+ - Authentication der RFID-Karten
+ - Bewertungen an anderen Computern einsehen
+ - Abfrage von Vorlesungsnamen über einen Kalender
+ - Unterscheidbarkeit der Bewertungen nach User
+
+Diese Funktionen wurden hintenangestellt da sie für das MVP nicht benötigt werden. Diese Funktionen ermöglichen zwar die Funktionalitäten sowie die Usability von FeedBecky zu verbessern und zu erweitern sind jedoch nicht erfolderlich um das Produkt zu demonstrieren. Das User-Feedback haben wir letzentlich trotzdem implementiert da wir noch ein wenig Zeit hatten und es mit relativ wenig Aufwand umsetzbar war.
 
 ## Geschäftsmodell
+### Value Proposition
+
+![Vorbereitungstreffen](https://github.com/CrystalCake/FeedBecky/blob/master/Images/Value%20Proposition.png)
 
 ## Vorgehensweise
+
+### Themenfindung
+
+
+### Kick-Off Termin
 Nachdem die Grundidee für das Projekt in der Vorlesung entstanden war haben wir uns noch einmal an der Hochschule Reutlingen getroffen. Dabei haben wir den groben Aufbau des Projektes besprochen und uns dazu entschlossen mit einem Data Access Object zu arbeiten. Wir haben dann einmal sämtliche Datenbankzugriffe die für das Projekt benötigt werden und von welchem Pi aus diese getätigt werden festgehalten. 
 
 ![Vorbereitungstreffen](https://github.com/CrystalCake/FeedBecky/blob/master/Images/Vorbereitung_2.jpeg)
